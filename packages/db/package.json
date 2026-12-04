@@ -19,14 +19,14 @@
     "db:deploy": "prisma migrate deploy"
   },
   "dependencies": {
-    "@prisma/adapter-pg": "^7.0.0",
-    "@prisma/client": "^7.0.0",
-    "dotenv": "^17.2.1",
-    "pg": "^8.16.3"
+    "@prisma/adapter-pg": "catalog:",
+    "@prisma/client": "catalog:",
+    "dotenv": "catalog:",
+    "pg": "catalog:"
   },
   "devDependencies": {
-    "@types/pg": "^8.15.5",
-    "prisma": "^7.0.0",
-    "tsx": "^4.20.5"
+    "@types/pg": "catalog:",
+    "prisma": "catalog:",
+    "tsx": "catalog:"
   }
 }
