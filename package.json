@@ -25,12 +25,12 @@
   },
   "devDependencies": {
     "@workspace/typescript-config": "workspace:*",
-    "husky": "^9.1.7",
-    "lint-staged": "^16.2.6",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
-    "turbo": "2.11.13",
-    "typescript": "^7.0.2"
+    "husky": "catalog:",
+    "lint-staged": "catalog:",
+    "oxfmt": "catalog:",
+    "oxlint": "catalog:",
+    "turbo": "catalog:",
+    "typescript": "catalog:"
   },
   "devEngines": {
     "packageManager": {

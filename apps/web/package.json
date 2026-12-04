@@ -12,22 +12,22 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@supabase/ssr": "^0.7.0",
-    "@supabase/supabase-js": "^2.81.1",
+    "@supabase/ssr": "catalog:",
+    "@supabase/supabase-js": "catalog:",
     "@workspace/ui": "workspace:*",
-    "lucide-react": "^0.554.0",
-    "next": "16.5.0",
-    "next-themes": "^0.4.6",
+    "lucide-react": "catalog:",
+    "next": "catalog:",
+    "next-themes": "catalog:",
     "react": "19.2.7",
     "react-dom": "19.2.7",
-    "zod": "^4.1.12"
+    "zod": "catalog:"
   },
   "devDependencies": {
-    "@types/node": "^22.19.0",
+    "@types/node": "catalog:",
     "@types/react": "19.2.17",
     "@types/react-dom": "19.2.3",
     "@workspace/db": "workspace:*",
     "@workspace/typescript-config": "workspace:*",
-    "typescript": "^7.0.2"
+    "typescript": "catalog:"
   }
 }
