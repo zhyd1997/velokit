@@ -8,23 +8,19 @@ export const getUser = cache(async (userId?: string) => {
   const session = await verifySession();
   if (!session) return null;
 
-  try {
-    const supabase = await createClient();
+  const supabase = await createClient();
 
-    const id = userId || session.user.id;
+  const id = userId || session.user.id;
 
-    const { data, error } = await supabase
-      .from("users")
-      .select<string, UsersType["Row"]>("*")
-      .eq("id", id)
-      .maybeSingle();
+  const { data, error } = await supabase
+    .from("users")
+    .select<string, UsersType["Row"]>("*")
+    .eq("id", id)
+    .maybeSingle();
 
-    if (error) throw error;
+  if (error) throw error;
 
-    return data;
-  } catch (error) {
-    throw error;
-  }
+  return data;
 });
 
 export const createUser = async (

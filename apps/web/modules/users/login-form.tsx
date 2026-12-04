@@ -82,9 +82,9 @@ export const LoginForm: FC<LoginFormProps> = () => {
         </button>
         <p className="text-center text-sm text-muted-foreground">
           Don't have an account?{" "}
-          <a href="/signup" className="text-primary hover:underline">
+          <Link href="/signup" className="text-primary hover:underline">
             Sign up
-          </a>
+          </Link>
         </p>
       </div>
 

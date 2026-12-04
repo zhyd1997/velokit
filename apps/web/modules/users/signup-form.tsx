@@ -2,6 +2,7 @@
 
 import type { FC } from "react";
 import { useActionState } from "react";
+import Link from "next/link";
 
 import { signupAction } from "@/app/actions/auth/signup";
 
@@ -166,9 +167,9 @@ export const SignupForm: FC<SignupFormProps> = () => {
         </button>
         <p className="text-sm text-center text-muted-foreground">
           Already have an account?{" "}
-          <a href="/login" className="text-primary hover:underline">
+          <Link href="/login" className="text-primary hover:underline">
             Sign in
-          </a>
+          </Link>
         </p>
       </div>
 
