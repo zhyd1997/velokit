@@ -40,7 +40,6 @@ A modern fullstack starter kit powered by:
     - [db](packages/db) - Database schema and migrations
       - **Prisma** for ORM [![Made with Prisma](https://made-with.prisma.io/dark.svg)](https://prisma.io)
       - **Supabase** self-hosted guide
-    - [eslint-config](packages/eslint-config) - Shared ESLint configuration
     - [typescript-config](packages/typescript-config) - Shared TypeScript `tsconfig.json`
     - [ui](packages/ui) - Shared React component library
       - **shadcn/ui** for UI components

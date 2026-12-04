@@ -93,7 +93,6 @@ export const DevExperienceSection: FC<DevExperienceSectionProps> = () => {
               <div className="ml-4">📁 web/</div>
               <div>📁 packages/</div>
               <div className="ml-4">📁 db/</div>
-              <div className="ml-4">📁 eslint-config/</div>
               <div className="ml-4">📁 typescript-config/</div>
               <div className="ml-4">📁 ui/</div>
             </div>
