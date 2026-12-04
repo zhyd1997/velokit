@@ -32,6 +32,13 @@
     "turbo": "2.11.13",
     "typescript": "^7.0.2"
   },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.26.0",
+      "onFail": "download"
+    }
+  },
   "engines": {
     "node": ">=22.21.1"
   },
