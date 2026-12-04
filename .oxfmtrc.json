@@ -1,5 +1,11 @@
 {
   "$schema": "./node_modules/oxfmt/configuration_schema.json",
   "printWidth": 80,
-  "ignorePatterns": ["build", "coverage", ".next"]
+  "ignorePatterns": [
+    "build",
+    "coverage",
+    ".next",
+    "**/generated/**",
+    "**/migrations/snapshots/**"
+  ]
 }

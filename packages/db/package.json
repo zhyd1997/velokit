@@ -14,19 +14,23 @@
     ".": "./src/index.ts"
   },
   "scripts": {
-    "db:generate": "prisma generate",
-    "db:migrate": "prisma migrate dev",
-    "db:deploy": "prisma migrate deploy"
+    "db:generate": "prisma contract emit",
+    "db:migrate": "prisma db migrate",
+    "db:deploy": "prisma db migrate"
   },
   "dependencies": {
-    "@prisma/adapter-pg": "^7.0.0",
-    "@prisma/client": "^7.0.0",
+    "@prisma/orm-family-sql": "8.0.0-rc.28",
+    "@prisma/orm-framework": "8.0.0-rc.28",
+    "@prisma/orm-postgres": "8.0.0-rc.28",
+    "@prisma/orm-target-postgres": "8.0.0-rc.28",
+    "@prisma/orm-toolchain": "8.0.0-rc.28",
     "dotenv": "^17.2.1",
-    "pg": "^8.16.3"
+    "pg": "^8.22.0",
+    "temporal-polyfill": "^1.0.9"
   },
   "devDependencies": {
-    "@types/pg": "^8.15.5",
-    "prisma": "^7.0.0",
+    "@types/pg": "^8.20.0",
+    "prisma": "8.0.0-rc.39",
     "tsx": "^4.20.5"
   }
 }

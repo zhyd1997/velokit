@@ -1,4 +1,4 @@
-import { Prisma } from "@workspace/db";
+import type { User } from "@workspace/db";
 
 export const DB_SCHEMA = "public";
 
@@ -30,7 +30,7 @@ type CreateTableType<T> = {
 export type Database = {
   [DB_SCHEMA]: {
     Tables: {
-      users: CreateTableType<Prisma.UserGetPayload<{}>>;
+      users: CreateTableType<User>;
     };
   };
 };

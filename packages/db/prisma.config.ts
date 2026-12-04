@@ -1,18 +1,26 @@
 import "dotenv/config";
-import { defineConfig } from "prisma/config";
+import { definePrismaConfig } from "prisma/config";
+import {
+  defineConfig as definePostgresConfig,
+  postgres15,
+  postgresDriver,
+  prisma7Schema,
+} from "@prisma/orm-postgres/config";
 
-// DIRECT_URL is required for migrations; a placeholder allows `prisma generate` without .env.
+// DIRECT_URL is the migration connection. A placeholder lets `prisma contract emit` run without .env.
 const databaseUrl =
   process.env.DIRECT_URL ??
   process.env.DATABASE_URL ??
   "postgresql://placeholder:5432/placeholder";
 
-export default defineConfig({
-  schema: "prisma/schema.prisma",
-  migrations: {
-    path: "prisma/migrations",
-  },
-  datasource: {
-    url: databaseUrl,
-  },
+export default definePrismaConfig({
+  orm: definePostgresConfig({
+    contract: prisma7Schema("prisma/schema.prisma", {
+      requiredCapabilities: [...postgres15, ...postgresDriver],
+    }),
+    output: "generated/prisma8",
+    db: {
+      connection: databaseUrl,
+    },
+  }),
 });
