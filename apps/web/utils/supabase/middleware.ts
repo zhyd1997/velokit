@@ -13,7 +13,7 @@ export async function updateSession(request: NextRequest) {
   // 2. Check if the current route is protected or public
   const path = request.nextUrl.pathname;
   const isProtectedRoute = protectedRoutes.includes(path);
-  const isPublicRoute = publicRoutes.includes(path);
+  const _isPublicRoute = publicRoutes.includes(path);
 
   const supabase = createServerClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,
@@ -24,7 +24,7 @@ export async function updateSession(request: NextRequest) {
           return request.cookies.getAll();
         },
         setAll(cookiesToSet) {
-          cookiesToSet.forEach(({ name, value, options }) =>
+          cookiesToSet.forEach(({ name, value }) =>
             request.cookies.set(name, value),
           );
           supabaseResponse = NextResponse.next({
@@ -57,7 +57,7 @@ export async function updateSession(request: NextRequest) {
 
   // 5. Redirect to `/dashboard` or `/private` if the user is authenticated
   // if (
-  //   isPublicRoute &&
+  //   _isPublicRoute &&
   //   user &&
   //   !request.nextUrl.pathname.startsWith("/private")
   // ) {

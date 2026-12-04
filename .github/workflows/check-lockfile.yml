@@ -1,7 +1,6 @@
 name: Check Lockfile Integrity
 
-on:
-  push
+on: push
 
 permissions:
   contents: read
@@ -23,9 +22,9 @@ jobs:
         uses: actions/setup-node@v6
         with:
           node-version: 22.21.1
-          cache: 'pnpm'
+          cache: "pnpm"
 
       - name: Check for peer dependency warnings
         run: |
           pnpm install --frozen-lockfile --strict-peer-dependencies
-          pnpm add -D eslint -w
+          pnpm add -D oxlint -w

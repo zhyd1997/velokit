@@ -3,39 +3,37 @@
   "version": "0.6.0",
   "private": true,
   "keywords": [
-    "turbo",
     "nextjs",
-    "tailwind css",
-    "shadcn/ui",
     "prisma",
-    "supabase"
+    "shadcn/ui",
+    "supabase",
+    "tailwind css",
+    "turbo"
   ],
+  "license": "MIT",
   "author": {
     "name": "zhyd1997",
     "email": "zhyd007@gmail.com",
     "url": "https://github.com/zhyd1997"
   },
-  "license": "MIT",
   "scripts": {
     "build": "turbo build",
     "dev": "turbo dev",
     "lint": "turbo lint",
-    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
+    "format": "oxfmt",
     "prepare": "husky"
   },
   "devDependencies": {
-    "@typescript/native": "npm:typescript@^7.0.2",
-    "@workspace/eslint-config": "workspace:*",
     "@workspace/typescript-config": "workspace:*",
-    "eslint": "^9.39.0",
     "husky": "^9.1.7",
     "lint-staged": "^16.2.6",
-    "prettier": "^3.6.2",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "turbo": "^2.5.8",
-    "typescript": "npm:@typescript/typescript6@^6.0.2"
+    "typescript": "^7.0.2"
   },
-  "packageManager": "pnpm@12.26.0",
   "engines": {
     "node": ">=22.21.1"
-  }
+  },
+  "packageManager": "pnpm@12.26.0"
 }

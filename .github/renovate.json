@@ -32,22 +32,15 @@
     {
       "description": "Group TypeScript ecosystem",
       "groupName": "TypeScript",
-      "matchPackageNames": [
-        "typescript",
-        "@typescript/native",
-        "@typescript/typescript6",
-        "/^@types\\//",
-        "typescript-eslint",
-        "/^typescript-eslint/"
-      ],
+      "matchPackageNames": ["typescript", "/^@types\\//"],
       "automerge": false,
       "automergeType": "pr",
       "schedule": ["before 10am on monday"]
     },
     {
-      "description": "Group ESLint ecosystem",
-      "groupName": "ESLint",
-      "matchPackageNames": ["eslint", "/^eslint-/", "/^@eslint\\//"],
+      "description": "Group Oxc toolchain",
+      "groupName": "Oxc",
+      "matchPackageNames": ["oxlint", "oxfmt", "/^oxlint-/", "/^@oxlint\\//"],
       "automerge": false,
       "automergeType": "pr",
       "schedule": ["before 10am on monday"]
@@ -63,11 +56,7 @@
     {
       "description": "Group build tools",
       "groupName": "Build tools",
-      "matchPackageNames": [
-        "prettier",
-        "/^@tailwindcss\\//",
-        "/^tailwindcss/"
-      ],
+      "matchPackageNames": ["/^@tailwindcss\\//", "/^tailwindcss/"],
       "automerge": false,
       "automergeType": "pr",
       "schedule": ["before 10am on monday"]
