@@ -1,6 +1,11 @@
 packages:
   - "apps/*"
   - "packages/*"
+# typescript-eslint 8.74 optionally peers @typescript/native at a 7.1 prerelease.
+# This repo uses TypeScript 7.0.2 for tsc and the TypeScript 6 API for eslint.
+peerDependencyRules:
+  allowedVersions:
+    "@typescript-eslint/typescript-estree>@typescript/native": "7"
 allowBuilds:
   '@prisma/engines': true
   core-js-pure: true
