@@ -24,6 +24,7 @@
     "prepare": "husky"
   },
   "devDependencies": {
+    "@typescript/native": "npm:typescript@^7.0.2",
     "@workspace/eslint-config": "workspace:*",
     "@workspace/typescript-config": "workspace:*",
     "eslint": "^9.39.0",
@@ -31,7 +32,7 @@
     "lint-staged": "^16.2.6",
     "prettier": "^3.6.2",
     "turbo": "^2.5.8",
-    "typescript": "5.9.3"
+    "typescript": "npm:@typescript/typescript6@^6.0.2"
   },
   "packageManager": "pnpm@12.26.0",
   "engines": {

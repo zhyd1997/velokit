@@ -34,6 +34,8 @@
       "groupName": "TypeScript",
       "matchPackageNames": [
         "typescript",
+        "@typescript/native",
+        "@typescript/typescript6",
         "/^@types\\//",
         "typescript-eslint",
         "/^typescript-eslint/"
