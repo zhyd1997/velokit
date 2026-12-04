@@ -29,7 +29,7 @@
     "lint-staged": "^16.2.6",
     "oxfmt": "^0.81.0",
     "oxlint": "^1.96.0",
-    "turbo": "^2.5.8",
+    "turbo": "2.11.13",
     "typescript": "^7.0.2"
   },
   "engines": {
